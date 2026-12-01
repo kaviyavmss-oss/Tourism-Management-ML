@@ -1,0 +1,1399 @@
+TOURISM PROJECT FILE INVENTORY
+=================================================================
+
+File: 01_Category_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\01_Category_Distribution.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 01_Dataset_Overview.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\01_Dataset_Overview.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 01_Missing_Values.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\01_Missing_Values.png
+Size: 0.08 MB
+-----------------------------------------------------------------
+File: 01_Road_Length_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\01_Road_Length_Distribution.png
+Size: 0.07 MB
+-----------------------------------------------------------------
+File: 02_Category_Pie_Chart.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\02_Category_Pie_Chart.png
+Size: 0.29 MB
+-----------------------------------------------------------------
+File: 02_Distribution_AttractionCategory_Encoded.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_AttractionCategory_Encoded.png
+Size: 0.15 MB
+-----------------------------------------------------------------
+File: 02_Distribution_AttractionCityId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_AttractionCityId.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: 02_Distribution_AttractionCountry_Encoded.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_AttractionCountry_Encoded.png
+Size: 0.10 MB
+-----------------------------------------------------------------
+File: 02_Distribution_AttractionId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_AttractionId.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 02_Distribution_AttractionTypeId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_AttractionTypeId.png
+Size: 0.13 MB
+-----------------------------------------------------------------
+File: 02_Distribution_Rating.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_Rating.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: 02_Distribution_TransactionId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_TransactionId.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 02_Distribution_UserCityId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_UserCityId.png
+Size: 0.13 MB
+-----------------------------------------------------------------
+File: 02_Distribution_UserContinentId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_UserContinentId.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 02_Distribution_UserId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_UserId.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 02_Distribution_VisitMode_Encoded.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_VisitMode_Encoded.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 02_Distribution_VisitModeId.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_VisitModeId.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 02_Distribution_VisitMonth.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_VisitMonth.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 02_Distribution_VisitYear.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\02_Distribution_VisitYear.png
+Size: 0.15 MB
+-----------------------------------------------------------------
+File: 02_Hotel_Type_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\02_Hotel_Type_Distribution.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 02_Road_Length_Boxplot.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\02_Road_Length_Boxplot.png
+Size: 0.04 MB
+-----------------------------------------------------------------
+File: 03_All_Intent_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\03_All_Intent_Distribution.png
+Size: 0.37 MB
+-----------------------------------------------------------------
+File: 03_Cancellation_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\03_Cancellation_Distribution.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 03_Rating_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\03_Rating_Distribution.png
+Size: 0.08 MB
+-----------------------------------------------------------------
+File: 03_Road_Length_Log_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\03_Road_Length_Log_Distribution.png
+Size: 0.06 MB
+-----------------------------------------------------------------
+File: 04_Cancellation_By_Hotel.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\04_Cancellation_By_Hotel.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 04_Rating_Percentage.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\04_Rating_Percentage.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 04_Road_Direction_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\04_Road_Direction_Distribution.png
+Size: 0.06 MB
+-----------------------------------------------------------------
+File: 04_Top_15_Intents.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\04_Top_15_Intents.png
+Size: 0.21 MB
+-----------------------------------------------------------------
+File: 05_Instruction_Length.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\05_Instruction_Length.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 05_Road_Type_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\05_Road_Type_Distribution.png
+Size: 0.10 MB
+-----------------------------------------------------------------
+File: 05_Top_Attractions.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\05_Top_Attractions.png
+Size: 0.22 MB
+-----------------------------------------------------------------
+File: 05_Yearly_Bookings.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\05_Yearly_Bookings.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 06_Category_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\06_Category_Distribution.png
+Size: 0.21 MB
+-----------------------------------------------------------------
+File: 06_Instruction_Word_Count.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\06_Instruction_Word_Count.png
+Size: 0.15 MB
+-----------------------------------------------------------------
+File: 06_Monthly_Bookings.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\06_Monthly_Bookings.png
+Size: 0.05 MB
+-----------------------------------------------------------------
+File: 06_Node_Geographical_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\06_Node_Geographical_Distribution.png
+Size: 1.85 MB
+-----------------------------------------------------------------
+File: 07_Category_Average_Rating.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\07_Category_Average_Rating.png
+Size: 0.21 MB
+-----------------------------------------------------------------
+File: 07_Hotel_Monthly_Bookings.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\07_Hotel_Monthly_Bookings.png
+Size: 0.05 MB
+-----------------------------------------------------------------
+File: 07_Response_Length.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\07_Response_Length.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 07_Road_Spatial_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\07_Road_Spatial_Distribution.png
+Size: 1.82 MB
+-----------------------------------------------------------------
+File: 08_Lead_Time_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\08_Lead_Time_Distribution.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 08_Node_Degree_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Charts\08_Node_Degree_Distribution.png
+Size: 0.05 MB
+-----------------------------------------------------------------
+File: 08_Response_Word_Count.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\08_Response_Word_Count.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 08_Visit_Mode_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\08_Visit_Mode_Distribution.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 09_Geography_AttractionCityName.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\09_Geography_AttractionCityName.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: 09_Geography_AttractionCountry.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\09_Geography_AttractionCountry.png
+Size: 0.08 MB
+-----------------------------------------------------------------
+File: 09_Geography_AttractionRegion.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\09_Geography_AttractionRegion.png
+Size: 0.08 MB
+-----------------------------------------------------------------
+File: 09_Geography_UserCityName.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\09_Geography_UserCityName.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 09_Geography_UserCountry.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\09_Geography_UserCountry.png
+Size: 0.16 MB
+-----------------------------------------------------------------
+File: 09_Geography_UserRegion.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\09_Geography_UserRegion.png
+Size: 0.17 MB
+-----------------------------------------------------------------
+File: 09_Instruction_Response_Comparison.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\09_Instruction_Response_Comparison.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: 09_Lead_Time_By_Cancellation.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\09_Lead_Time_By_Cancellation.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 10_Category_Intent_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\10_Category_Intent_Heatmap.png
+Size: 0.46 MB
+-----------------------------------------------------------------
+File: 10_Stay_Duration.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\10_Stay_Duration.png
+Size: 0.04 MB
+-----------------------------------------------------------------
+File: 10_User_Visit_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\10_User_Visit_Distribution.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: 11_Instruction_Word_Frequency.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\11_Instruction_Word_Frequency.png
+Size: 0.15 MB
+-----------------------------------------------------------------
+File: 11_Stay_By_Hotel.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\11_Stay_By_Hotel.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 11_Yearly_Visit_Trends.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\11_Yearly_Visit_Trends.png
+Size: 0.15 MB
+-----------------------------------------------------------------
+File: 12_Monthly_Visit_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\12_Monthly_Visit_Distribution.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: 12_Repeated_Guests.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\12_Repeated_Guests.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 12_Response_Word_Frequency.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\12_Response_Word_Frequency.png
+Size: 0.15 MB
+-----------------------------------------------------------------
+File: 13_Top_Tags.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\13_Top_Tags.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: 13_Total_Guests.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\13_Total_Guests.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 13_Year_Month_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\13_Year_Month_Heatmap.png
+Size: 0.13 MB
+-----------------------------------------------------------------
+File: 14_Country_Rating.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\14_Country_Rating.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: 14_Text_Length_Correlation.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\14_Text_Length_Correlation.png
+Size: 0.22 MB
+-----------------------------------------------------------------
+File: 14_Top_Countries.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\14_Top_Countries.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 15_Instruction_Length_By_Category.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Charts\15_Instruction_Length_By_Category.png
+Size: 0.22 MB
+-----------------------------------------------------------------
+File: 15_Market_Segment.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\15_Market_Segment.png
+Size: 0.05 MB
+-----------------------------------------------------------------
+File: 15_Rating_Visit_Mode_Boxplot.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\15_Rating_Visit_Mode_Boxplot.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: 16_Correlation_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Charts\16_Correlation_Heatmap.png
+Size: 0.10 MB
+-----------------------------------------------------------------
+File: 16_Distribution_Channel.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\16_Distribution_Channel.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 17_Room_Type_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\17_Room_Type_Heatmap.png
+Size: 0.06 MB
+-----------------------------------------------------------------
+File: 18_ADR_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\18_ADR_Distribution.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 19_ADR_By_Hotel.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\19_ADR_By_Hotel.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 20_Meal_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\20_Meal_Distribution.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 21_Special_Requests.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\21_Special_Requests.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 22_Deposit_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\22_Deposit_Distribution.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: 23_Customer_Type.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\23_Customer_Type.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: 24_Correlation_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\24_Correlation_Heatmap.png
+Size: 0.41 MB
+-----------------------------------------------------------------
+File: 25_Daily_Arrival_Trend.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\25_Daily_Arrival_Trend.png
+Size: 0.13 MB
+-----------------------------------------------------------------
+File: 26_Reservation_Status.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\26_Reservation_Status.png
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: Actual_vs_Predicted.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\Actual_vs_Predicted.csv
+Size: 0.51 MB
+-----------------------------------------------------------------
+File: ADR_By_Hotel.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\ADR_By_Hotel.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Assigned_Room_Types.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Assigned_Room_Types.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Attraction_Category_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Attraction_Category_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Attraction_Location_Verification.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Attraction_Location_Verification.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Attraction_Similarity_Matrix.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results\Attraction_Similarity_Matrix.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Attraction_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results\Attraction_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: AttractionCityName_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\AttractionCityName_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: AttractionCountry_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\AttractionCountry_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: AttractionRegion_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\AttractionRegion_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Average_Rating_By_Category.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Average_Rating_By_Category.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: average_rating_by_region.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\average_rating_by_region.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: Average_Rating_by_Sentiment.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Average_Rating_by_Sentiment.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Average_Rating_by_Sentiment.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Average_Rating_by_Sentiment.png
+Size: 0.07 MB
+-----------------------------------------------------------------
+File: Average_Rating_By_Visit_Mode.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Average_Rating_By_Visit_Mode.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: bitext-travel-llm-chatbot-training-dataset.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\bitext-travel-llm-chatbot-training-dataset.csv
+Size: 18.77 MB
+-----------------------------------------------------------------
+File: Booking_Predictions.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\Booking_Predictions.csv
+Size: 0.16 MB
+-----------------------------------------------------------------
+File: Cancellation_By_Hotel.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Cancellation_By_Hotel.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Cancellation_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Cancellation_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Categorical_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Categorical_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Category_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Category_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Category_Intent_Crosstab.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Category_Intent_Crosstab.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Category_Percentage.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Category_Percentage.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Category_Wise_Text_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Category_Wise_Text_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Chatbot_Predictions.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results\Chatbot_Predictions.csv
+Size: 0.62 MB
+-----------------------------------------------------------------
+File: Chennai_Central_to_Marina_Interactive_Map.html
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Central_to_Marina_Interactive_Map.html
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: Chennai_Central_to_Marina_Route.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Central_to_Marina_Route.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Chennai_Component_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Component_Summary.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Chennai_Directed_Routing_Graph.npz
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Directed_Routing_Graph.npz
+Size: 4.92 MB
+-----------------------------------------------------------------
+File: Chennai_Largest_Component_Nodes.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Largest_Component_Nodes.csv
+Size: 17.03 MB
+-----------------------------------------------------------------
+File: Chennai_Multiple_Route_Evaluation.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Multiple_Route_Evaluation.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Chennai_Multiple_Route_Evaluation_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Multiple_Route_Evaluation_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Chennai_Node_Components.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Node_Components.csv
+Size: 17.13 MB
+-----------------------------------------------------------------
+File: Chennai_Road_Edges.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Road_Edges.csv
+Size: 36.28 MB
+-----------------------------------------------------------------
+File: Chennai_Road_Nodes.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Road_Nodes.csv
+Size: 16.17 MB
+-----------------------------------------------------------------
+File: Chennai_Route_Test_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Route_Test_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Chennai_Routing_Node_Index.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Chennai_Routing_Node_Index.csv
+Size: 19.30 MB
+-----------------------------------------------------------------
+File: City.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\City.xlsx
+Size: 0.20 MB
+-----------------------------------------------------------------
+File: City_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\City_Cleaned.xlsx
+Size: 0.19 MB
+-----------------------------------------------------------------
+File: Classification_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\Classification_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Conflicting_Instruction_Labels.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Conflicting_Instruction_Labels.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Connected_Components.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_Final_Results\Connected_Components.csv
+Size: 9.26 MB
+-----------------------------------------------------------------
+File: Corrected_Attraction_Details.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results\Corrected_Attraction_Details.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Correlation_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Correlation_Heatmap.png
+Size: 0.13 MB
+-----------------------------------------------------------------
+File: Correlation_Matrix.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Correlation_Matrix.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Correlation_Matrix.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Correlation_Matrix.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Correlation_Matrix.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Correlation_Matrix.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Country.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Country.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Country_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Country_Cleaned.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Country_Rating_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Country_Rating_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Customer_Type_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Customer_Type_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Daily_Arrival_Counts.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Daily_Arrival_Counts.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Data_Quality_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Data_Quality_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset1_EDA_Complete_Results (1).zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1).zip
+Size: 3.51 MB
+-----------------------------------------------------------------
+File: Dataset1_EDA_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Dataset1_EDA_Report.txt
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: Dataset1_Final_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results\Dataset1_Final_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset1_Final_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results.zip
+Size: 0.16 MB
+-----------------------------------------------------------------
+File: Dataset2_EDA_Complete_Results (1).zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1).zip
+Size: 6.44 MB
+-----------------------------------------------------------------
+File: Dataset2_EDA_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Dataset2_EDA_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset3_EDA_Complete_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results.zip
+Size: 2.26 MB
+-----------------------------------------------------------------
+File: Dataset3_EDA_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Dataset3_EDA_Report.txt
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Dataset3_KNN_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results.zip
+Size: 4.11 MB
+-----------------------------------------------------------------
+File: Dataset4_EDA_Complete_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results.zip
+Size: 1.18 MB
+-----------------------------------------------------------------
+File: Dataset4_EDA_Summary_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Dataset4_EDA_Summary_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset4_KNN_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results.zip
+Size: 1.60 MB
+-----------------------------------------------------------------
+File: Dataset5_EDA_Complete_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results.zip
+Size: 2.33 MB
+-----------------------------------------------------------------
+File: Dataset5_EDA_Summary_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Dataset5_EDA_Summary_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset5_Final_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results\Dataset5_Final_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset5_KNN_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results.zip
+Size: 2.70 MB
+-----------------------------------------------------------------
+File: Dataset6_EDA_Complete_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Complete_Results.zip
+Size: 3.92 MB
+-----------------------------------------------------------------
+File: Dataset6_EDA_Summary_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Dataset6_EDA_Summary_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset6_Final_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_Final_Results\Dataset6_Final_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset6_Final_Results.zip
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_Final_Results.zip
+Size: 2.60 MB
+-----------------------------------------------------------------
+File: Dataset6_Final_Route_Optimisation_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Dataset6_Final_Route_Optimisation_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Dataset_Overview.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Dataset_Overview.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Deposit_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Deposit_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Distinct_Attractions_Per_User.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Distinct_Attractions_Per_User.csv
+Size: 0.25 MB
+-----------------------------------------------------------------
+File: Distribution_Channel.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Distribution_Channel.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Duplicate_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Duplicate_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Edge_Endpoint_Validation.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Edge_Endpoint_Validation.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Encoded_Column_Validation.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Encoded_Column_Validation.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Final_EDA_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Final_EDA_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Final_EDA_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Final_EDA_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Final_EDA_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Final_EDA_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Final_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\Final_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: First_Five_Records.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\First_Five_Records.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Hotel_Booking_Cleaned.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Hotel_Booking_Cleaned.csv
+Size: 12.23 MB
+-----------------------------------------------------------------
+File: Hotel_Booking_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Hotel_Booking_Cleaned.xlsx
+Size: 9.47 MB
+-----------------------------------------------------------------
+File: Hotel_Booking_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Hotel_Booking_Preprocessed.csv
+Size: 9.25 MB
+-----------------------------------------------------------------
+File: Hotel_Booking_Preprocessed.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Hotel_Booking_Preprocessed.xlsx
+Size: 6.86 MB
+-----------------------------------------------------------------
+File: hotel_bookings.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\hotel_bookings.csv
+Size: 16.07 MB
+-----------------------------------------------------------------
+File: Hotel_Monthly_Bookings.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Hotel_Monthly_Bookings.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Hotel_Type_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Hotel_Type_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Hotel_Wise_Business_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Hotel_Wise_Business_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Individual_Series_Trends.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Individual_Series_Trends.png
+Size: 0.45 MB
+-----------------------------------------------------------------
+File: Instruction_Response_Comparison.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Instruction_Response_Comparison.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Instruction_Text_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Instruction_Text_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Instruction_Word_Frequency.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Instruction_Word_Frequency.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Intent_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Intent_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Intent_Percentage.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Intent_Percentage.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Intent_Wise_Text_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Intent_Wise_Text_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: IQR_Outlier_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\IQR_Outlier_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Item.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Item.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Item_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Item_Cleaned.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: KNN_Actual_vs_Predicted.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\KNN_Actual_vs_Predicted.png
+Size: 0.28 MB
+-----------------------------------------------------------------
+File: KNN_Chatbot_Confusion_Matrix.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results\KNN_Chatbot_Confusion_Matrix.png
+Size: 0.80 MB
+-----------------------------------------------------------------
+File: KNN_Classification_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results\KNN_Classification_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: KNN_Classwise_AUC_Results.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\KNN_Classwise_AUC_Results.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: KNN_Confusion_Matrix.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\KNN_Confusion_Matrix.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: KNN_Evaluation_Results.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\KNN_Evaluation_Results.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: KNN_Evaluation_Results.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\KNN_Evaluation_Results.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: KNN_Evaluation_Results.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results\KNN_Evaluation_Results.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: KNN_Evaluation_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\KNN_Evaluation_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: KNN_Forecasting_Error.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\KNN_Forecasting_Error.png
+Size: 0.08 MB
+-----------------------------------------------------------------
+File: KNN_Forecasting_Models.pkl
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\KNN_Forecasting_Models.pkl
+Size: 12.21 MB
+-----------------------------------------------------------------
+File: KNN_Hotel_Booking_Model.pkl
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\KNN_Hotel_Booking_Model.pkl
+Size: 15.10 MB
+-----------------------------------------------------------------
+File: KNN_Hotel_Confusion_Matrix.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\KNN_Hotel_Confusion_Matrix.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: KNN_Hotel_ROC_Curve.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_KNN_Results\KNN_Hotel_ROC_Curve.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: KNN_ROC_Curve.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\KNN_ROC_Curve.png
+Size: 0.23 MB
+-----------------------------------------------------------------
+File: KNN_Travel_Chatbot_Model.pkl
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_KNN_Results\KNN_Travel_Chatbot_Model.pkl
+Size: 3.39 MB
+-----------------------------------------------------------------
+File: Market_Segment_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Market_Segment_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Meal_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Meal_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Missing_Months_by_Series.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Missing_Months_by_Series.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Missing_Value_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Missing_Value_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Missing_Value_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Missing_Value_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Missing_Values.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Missing_Values.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Missing_Values_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Missing_Values_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Missing_Values_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Missing_Values_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Mode.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Mode.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Mode_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Mode_Cleaned.xlsx
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Monthly_Bookings.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Monthly_Bookings.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Monthly_Seasonality.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Monthly_Seasonality.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Monthly_Seasonality.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Monthly_Seasonality.png
+Size: 0.18 MB
+-----------------------------------------------------------------
+File: Monthly_Tourism_Trend.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Monthly_Tourism_Trend.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Monthly_Tourism_Trend.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Monthly_Tourism_Trend.png
+Size: 0.31 MB
+-----------------------------------------------------------------
+File: Monthly_Visit_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Monthly_Visit_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Nearest_Road_Nodes.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_Final_Results\Nearest_Road_Nodes.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Next_Month_Forecasts.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\Next_Month_Forecasts.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Node_Connectivity_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Node_Connectivity_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Node_Coordinate_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Node_Coordinate_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Node_Degree_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Node_Degree_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Node_Degree_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Node_Degree_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Numerical_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Numerical_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Numerical_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Numerical_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Outlier_adr.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\Outlier_adr.png
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Outlier_adults.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\Outlier_adults.png
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Outlier_lead_time.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\Outlier_lead_time.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: Outlier_total_nights.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\Outlier_total_nights.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: Outlier_total_of_special_requests.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Charts\Outlier_total_of_special_requests.png
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: Overall_WordCloud.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Overall_WordCloud.png
+Size: 1.80 MB
+-----------------------------------------------------------------
+File: Parking_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Parking_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Rating_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Rating_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Rating_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Rating_Distribution.png
+Size: 0.07 MB
+-----------------------------------------------------------------
+File: Rating_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Rating_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Rating_vs_Sentiment.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Rating_vs_Sentiment.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Rating_vs_Sentiment_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Rating_vs_Sentiment_Heatmap.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: Region.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Region.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Region_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Region_Cleaned.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Repeated_Guest_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Repeated_Guest_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Repeated_Instructions.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Repeated_Instructions.csv
+Size: 0.05 MB
+-----------------------------------------------------------------
+File: Required_Value_Validation.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Required_Value_Validation.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Reservation_Status.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Reservation_Status.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Reserved_Room_Types.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Reserved_Room_Types.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Reserved_vs_Assigned_Rooms.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Reserved_vs_Assigned_Rooms.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Response_Text_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Response_Text_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Response_Word_Frequency.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Response_Word_Frequency.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Review_Length_by_Sentiment.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Review_Length_by_Sentiment.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: Review_Length_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Review_Length_Distribution.png
+Size: 0.12 MB
+-----------------------------------------------------------------
+File: Review_Length_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Review_Length_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Direction_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Direction_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Length_By_Direction.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Length_By_Direction.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Length_By_Road_Type.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Length_By_Road_Type.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Length_Outlier_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Length_Outlier_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Length_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Length_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Name_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Name_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Network_Final_Preprocessing_Report.txt
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Road_Network_Final_Preprocessing_Report.txt
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Type_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Type_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Road_Type_Length_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Road_Type_Length_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Route_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_Final_Results\Route_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Sentiment_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Sentiment_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Sentiment_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Sentiment_Distribution.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: Sentiment_Pie_Chart.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Sentiment_Pie_Chart.png
+Size: 0.14 MB
+-----------------------------------------------------------------
+File: Series_Evaluation_Results.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_KNN_Results\Series_Evaluation_Results.csv
+Size: 0.02 MB
+-----------------------------------------------------------------
+File: Series_Length_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Series_Length_Distribution.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: Series_Record_Counts.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Series_Record_Counts.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Series_Tourism_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Series_Tourism_Summary.csv
+Size: 0.03 MB
+-----------------------------------------------------------------
+File: Special_Request_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Special_Request_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Statistical_Summary.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Statistical_Summary.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Tag_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Tag_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Connected_Components_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Tamil_Nadu_Connected_Components_Report.csv
+Size: 10.29 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Node_Connectivity_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Tamil_Nadu_Node_Connectivity_Report.csv
+Size: 98.28 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_OSM_Edges.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Tamil_Nadu_OSM_Edges.csv
+Size: 997.50 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_OSM_Edges_Routing_Clean.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Tamil_Nadu_OSM_Edges_Routing_Clean.csv
+Size: 997.50 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_OSM_Nodes.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Tamil_Nadu_OSM_Nodes.csv
+Size: 478.27 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Road_Edges_Final.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Tamil_Nadu_Road_Edges_Final.csv
+Size: 66.65 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Road_Edges_Final.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\copy of final roads and nodes\Tamil_Nadu_Road_Edges_Final.csv
+Size: 66.65 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Road_Edges_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Tamil_Nadu_Road_Edges_Preprocessed.csv
+Size: 66.65 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Road_Nodes_Final.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Tamil_Nadu_Road_Nodes_Final.csv
+Size: 76.13 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Road_Nodes_Final.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\copy of final roads and nodes\Tamil_Nadu_Road_Nodes_Final.csv
+Size: 76.13 MB
+-----------------------------------------------------------------
+File: Tamil_Nadu_Road_Nodes_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Tamil_Nadu_Road_Nodes_Preprocessed.csv
+Size: 76.13 MB
+-----------------------------------------------------------------
+File: Test_1_Chennai_to_Kapaleeshwarar_Route.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Test_1_Chennai_to_Kapaleeshwarar_Route.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Test_2_Egmore_to_Marina_Route.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Test_2_Egmore_to_Marina_Route.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Test_3_Chennai_to_Government_Route.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Test_3_Chennai_to_Government_Route.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Text_Length_Correlation.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Text_Length_Correlation.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Text_Quality_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Text_Quality_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Top_100_Longest_Roads.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Top_100_Longest_Roads.csv
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: top_10_attractions.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\top_10_attractions.png
+Size: 0.17 MB
+-----------------------------------------------------------------
+File: Top_10_Tourism_Series.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Top_10_Tourism_Series.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: Top_15_Attractions.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Top_15_Attractions.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Top_15_Countries.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Top_15_Countries.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Top_15_Intents.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Top_15_Intents.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Top_30_Words.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Top_30_Words.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Top_30_Words.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Top_30_Words.png
+Size: 0.18 MB
+-----------------------------------------------------------------
+File: Top_Road_Names.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\Preprocessed_Road_Network\Final_Verified_Road_Network\Dataset6_EDA_Results\Tables\Top_Road_Names.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Top_Words_by_Sentiment.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\Top_Words_by_Sentiment.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Tourism_KNN_Sentiment_Model.pkl
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Tourism_KNN_Sentiment_Model.pkl
+Size: 20.20 MB
+-----------------------------------------------------------------
+File: Tourism_Monthly_Cleaned.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Tourism_Monthly_Cleaned.csv
+Size: 4.24 MB
+-----------------------------------------------------------------
+File: Tourism_Monthly_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Tourism_Monthly_Cleaned.xlsx
+Size: 2.90 MB
+-----------------------------------------------------------------
+File: Tourism_Monthly_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Tourism_Monthly_Preprocessed.csv
+Size: 4.24 MB
+-----------------------------------------------------------------
+File: Tourism_Monthly_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Tourism_Monthly_Preprocessed.csv
+Size: 4.24 MB
+-----------------------------------------------------------------
+File: Tourism_Monthly_Preprocessed.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Tourism_Monthly_Preprocessed.xlsx
+Size: 2.86 MB
+-----------------------------------------------------------------
+File: Tourism_Recommendation_Location_Corrected.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Tourism_Recommendation_Location_Corrected.csv
+Size: 12.21 MB
+-----------------------------------------------------------------
+File: Tourism_Recommendation_Location_Corrected.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Tourism_Recommendation_Location_Corrected.xlsx
+Size: 6.08 MB
+-----------------------------------------------------------------
+File: Tourism_Recommendation_Model.pkl
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results\Tourism_Recommendation_Model.pkl
+Size: 7.94 MB
+-----------------------------------------------------------------
+File: Tourism_Recommendation_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Tourism_Recommendation_Preprocessed.csv
+Size: 9.43 MB
+-----------------------------------------------------------------
+File: Tourism_Recommendation_Preprocessed.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Tourism_Recommendation_Preprocessed.xlsx
+Size: 5.36 MB
+-----------------------------------------------------------------
+File: Tourism_Recommendations.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_Final_Results\Tourism_Recommendations.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Tourism_Value_Boxplot.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Tourism_Value_Boxplot.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: Tourism_Value_Distribution.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Tourism_Value_Distribution.png
+Size: 0.09 MB
+-----------------------------------------------------------------
+File: Tourism_Value_Outliers.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Tourism_Value_Outliers.csv
+Size: 0.92 MB
+-----------------------------------------------------------------
+File: Tourism_Value_Statistics.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Tourism_Value_Statistics.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Transaction.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Transaction.xlsx
+Size: 1.94 MB
+-----------------------------------------------------------------
+File: Transaction_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Transaction_Cleaned.xlsx
+Size: 1.57 MB
+-----------------------------------------------------------------
+File: transactions_by_region.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\transactions_by_region.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: Travel_Chatbot_Cleaned.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Travel_Chatbot_Cleaned.csv
+Size: 18.76 MB
+-----------------------------------------------------------------
+File: Travel_Chatbot_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Travel_Chatbot_Cleaned.xlsx
+Size: 1.74 MB
+-----------------------------------------------------------------
+File: Travel_Chatbot_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Travel_Chatbot_Preprocessed.csv
+Size: 19.12 MB
+-----------------------------------------------------------------
+File: Travel_Chatbot_Preprocessed.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Travel_Chatbot_Preprocessed.xlsx
+Size: 2.31 MB
+-----------------------------------------------------------------
+File: TripAdvisor_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\TripAdvisor_Cleaned.xlsx
+Size: 5.41 MB
+-----------------------------------------------------------------
+File: tripadvisor_hotel_reviews.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\tripadvisor_hotel_reviews.csv
+Size: 14.27 MB
+-----------------------------------------------------------------
+File: TripAdvisor_Sentiment_Preprocessed.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\TripAdvisor_Sentiment_Preprocessed.csv
+Size: 14.45 MB
+-----------------------------------------------------------------
+File: TripAdvisor_Sentiment_Preprocessed.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\TripAdvisor_Sentiment_Preprocessed.xlsx
+Size: 5.63 MB
+-----------------------------------------------------------------
+File: Type.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Type.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Type_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Type_Cleaned.xlsx
+Size: 0.01 MB
+-----------------------------------------------------------------
+File: Unique_Value_Counts.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Unique_Value_Counts.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Unique_Values_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Unique_Values_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Unique_Values_Report.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Travel Chatbot\Dataset5_EDA_Complete_Results\Tables\Unique_Values_Report.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Updated_Item.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Updated_Item.xlsx
+Size: 0.06 MB
+-----------------------------------------------------------------
+File: Updated_Item_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Updated_Item_Cleaned.xlsx
+Size: 0.05 MB
+-----------------------------------------------------------------
+File: User.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\User.xlsx
+Size: 0.84 MB
+-----------------------------------------------------------------
+File: User_Cleaned.xlsx
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\User_Cleaned.xlsx
+Size: 0.77 MB
+-----------------------------------------------------------------
+File: User_Visit_Frequency.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\User_Visit_Frequency.csv
+Size: 0.25 MB
+-----------------------------------------------------------------
+File: UserCityName_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\UserCityName_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: UserCountry_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\UserCountry_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: UserRegion_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\UserRegion_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Visit_Mode_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Visit_Mode_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: WordCloud_Negative.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\WordCloud_Negative.png
+Size: 1.24 MB
+-----------------------------------------------------------------
+File: WordCloud_Neutral.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\WordCloud_Neutral.png
+Size: 1.31 MB
+-----------------------------------------------------------------
+File: WordCloud_Positive.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Sentiment Analysis\Dataset2_EDA_Complete_Results (1)\WordCloud_Positive.png
+Size: 1.35 MB
+-----------------------------------------------------------------
+File: Year_Distribution.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Year_Distribution.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Year_Month_Seasonality_Heatmap.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Year_Month_Seasonality_Heatmap.png
+Size: 0.22 MB
+-----------------------------------------------------------------
+File: Yearly_Bookings.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Hotel_Booking_Demand\Dataset4_EDA_Complete_Results\Tables\Yearly_Bookings.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Yearly_Tourism_Trend.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Yearly_Tourism_Trend.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Yearly_Tourism_Trend.png
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Demand Forecasting\Dataset3_EDA_Complete_Results\Yearly_Tourism_Trend.png
+Size: 0.11 MB
+-----------------------------------------------------------------
+File: Yearly_Visit_Analysis.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Recommendation System\Dataset1_EDA_Complete_Results (1)\Dataset1_EDA_Results\Analysis_Tables\Yearly_Visit_Analysis.csv
+Size: 0.00 MB
+-----------------------------------------------------------------
+File: Zero_Length_Edge_Inspection.csv
+Location: C:\Users\HP\Downloads\Tourism Management Project\datasets\Geographical coordinates\OSM_TN_Topology_Extract\Zero_Length_Edge_Inspection.csv
+Size: 0.00 MB
+-----------------------------------------------------------------

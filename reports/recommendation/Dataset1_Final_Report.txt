@@ -1,0 +1,17 @@
+TOURISM RECOMMENDATION SYSTEM
+========================================
+
+Total records: 52930
+Unique users: 33530
+Unique attractions: 30
+Selected user: 14
+Recommendations generated: 5
+
+Location validation:
+Country: Indonesia
+Region: Bali
+
+Previously visited attractions recommended: 0
+
+Recommendation algorithm: Item-Based Collaborative Filtering
+Similarity measure: Cosine Similarity

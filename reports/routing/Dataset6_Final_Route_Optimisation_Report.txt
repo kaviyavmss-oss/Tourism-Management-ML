@@ -1,0 +1,65 @@
+======================================================================
+DATASET 6 - TOURISM ROUTE OPTIMISATION
+FINAL MODEL EVALUATION REPORT
+======================================================================
+
+1. PROJECT DESCRIPTION
+--------------------------------------------------
+A road-routing system developed using OpenStreetMap road network data for the Chennai region of Tamil Nadu.
+
+2. DATA SOURCE AND NETWORK
+--------------------------------------------------
+Data source: OpenStreetMap (OSM)
+Geographical coverage: Chennai bounding-box subset
+Routing algorithm: Dijkstra shortest path
+Graph type: Directed sparse graph
+Graph nodes: 497238
+Directed connections: 1043987
+Edge weight: Road distance in metres
+
+3. ROUTE TESTING RESULTS
+--------------------------------------------------
+  Test                          Origin           Destination  Origin_Snapping_m  Destination_Snapping_m  Road_Distance_km  Route_Nodes  Status
+Test 1 Chennai Central Railway Station Kapaleeshwarar Temple              53.86                   30.63             8.122          237 Success
+Test 2          Egmore Railway Station          Marina Beach             103.87                  173.40             5.435          209 Success
+Test 3 Chennai Central Railway Station     Government Museum              53.86                   35.13             5.034          167 Success
+
+4. PERFORMANCE SUMMARY
+--------------------------------------------------
+Routes tested: 3
+Successful routes: 3
+Failed routes: 0
+Success rate: 100.0%
+Average road distance: 6.197 km
+Shortest tested route: 5.034 km
+Longest tested route: 8.122 km
+Average route nodes: 204.33
+Maximum snapping distance: 173.4 metres
+
+5. MODEL WORKING PROCESS
+--------------------------------------------------
+1. Extract road network data from OSM.
+2. Clean and validate road edges and nodes.
+3. Create the Chennai road network subset.
+4. Build directed graph connections.
+5. Find nearest road nodes using Haversine distance.
+6. Calculate shortest paths using Dijkstra algorithm.
+7. Reconstruct and save route coordinates.
+8. Visualise routes using Folium.
+
+6. LIMITATIONS
+--------------------------------------------------
+- Routing coverage is restricted to the extracted Chennai bounding-box network.
+- Route optimisation is based on distance, not live traffic or travel time.
+- Landmark coordinates are approximate reference points.
+- The nearest road node may not be the exact entrance to a destination.
+- Some uncommon OSM one-way values were treated as bidirectional during graph construction.
+- Successful path generation does not independently prove that each route is globally optimal against real-world navigation data.
+
+7. CONCLUSION
+--------------------------------------------------
+The Dijkstra-based routing model successfully generated directed shortest-distance paths for the tested Chennai locations. Route coordinates and evaluation results were saved, and interactive route visualisation was completed. The model demonstrates the use of graph algorithms and geographical data for tourism route optimisation.
+
+======================================================================
+END OF DATASET 6 REPORT
+======================================================================

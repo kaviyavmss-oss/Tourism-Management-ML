@@ -1,0 +1,53 @@
+
+TOURISM MANAGEMENT PROJECT
+DATASET 5 - TRAVEL CHATBOT USING KNN
+
+Dataset Information
+-------------------
+Total records used: 31648
+Unique intents: 33
+Training records: 25318
+Testing records: 6330
+
+Algorithm
+---------
+K-Nearest Neighbors (KNN) Classifier
+
+Text Feature Extraction
+-----------------------
+TF-IDF Vectorization
+
+Model Parameters
+----------------
+Number of Neighbors: 5
+Distance Metric: Cosine
+Weights: Distance
+
+Evaluation Results
+------------------
+Accuracy: 0.9161
+Weighted Precision: 0.9179
+Weighted Recall: 0.9161
+Weighted F1-Score: 0.9164
+Macro F1-Score: 0.9171
+
+Sample Chatbot Test
+-------------------
+User Question: I want to book a flight
+Predicted Intent: book_flight
+Chatbot Response: To secure a flight ticket from {{ORIGIN_CITY}} to {{DESTINATION_CITY}}, adhere to these directions:
+
+1. Visit {{WEBSITE_URL}} or open the {{APP_NAME}}.
+2. Fill in {{ORIGIN_CITY}} as your departure point.
+3. Set {{DESTINATION_CITY}} as your arrival point.
+4. Select your specific travel dates and passenger count.
+5. Click the {{SEARCH_BUTTON}} to fetch the available flight options.
+
+Proceed to finalize your reservation by following the on-screen instructions. For additional help, please feel free to reach out.
+
+Conclusion
+----------
+The KNN model was trained to classify travel-related questions
+into their corresponding intents using TF-IDF features.
+The chatbot retrieves a stored response associated with the
+predicted intent from the training dataset.

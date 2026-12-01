@@ -1,0 +1,13 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+folium
+streamlit-folium
+scipy
+pillow

@@ -1,0 +1,6 @@
+Rank,AttractionId,Recommendation_Score,Attraction,AttractionCategory,AttractionCityName,AttractionRegion,AttractionCountry,Average_Rating,Number_of_Ratings
+1,749,0.9558412481865636,Tegenungan Waterfall,Waterfalls,"Kemenuh, Gianyar",Bali,Indonesia,3.895433789954338,2190
+2,737,0.7147616187711215,Tanah Lot Temple,Religious Sites,"Beraban, Tabanan",Bali,Indonesia,4.19480906921241,3352
+3,824,0.601847598458402,Uluwatu Temple,Religious Sites,"Pecatu, South Kuta",Bali,Indonesia,4.219410538850848,3359
+4,673,0.5166410743174639,Seminyak Beach,Beaches,Seminyak,Bali,Indonesia,3.800617707618394,2914
+5,369,0.49329074498997005,Kuta Beach - Bali,Beaches,Kuta,Bali,Indonesia,3.4151898734177215,2765

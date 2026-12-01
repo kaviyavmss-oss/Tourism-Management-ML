@@ -1,0 +1,29 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local database containing user accounts
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Private credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary and backup files
+*.log
+*.bak
+app_backup.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
