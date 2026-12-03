@@ -1339,6 +1339,160 @@ with header_right:
 
 
 # =========================================================
+# 13. DATASET MANAGEMENT AND MODEL ANALYTICS
+# =========================================================
+
+def show_dataset_management_page():
+    st.title("🗂️ Dataset Management")
+    st.write("Upload a CSV or Excel dataset to inspect it and explore its contents.")
+    st.info("Uploaded files are analysed in this session only. They do not replace project datasets or automatically retrain models.")
+
+    uploaded_file = st.file_uploader(
+        "Choose a dataset", type=["csv", "xlsx", "xls"],
+        help="Supported formats: CSV and Excel (.xlsx, .xls).",
+        key="dashboard_dataset_upload",
+    )
+
+    if uploaded_file is not None:
+        try:
+            if uploaded_file.name.lower().endswith(".csv"):
+                data = pd.read_csv(uploaded_file, low_memory=False)
+            else:
+                data = pd.read_excel(uploaded_file)
+
+            st.success(f"Loaded {uploaded_file.name} successfully.")
+            metric_cols = st.columns(4)
+            metric_cols[0].metric("Rows", f"{data.shape[0]:,}")
+            metric_cols[1].metric("Columns", f"{data.shape[1]:,}")
+            metric_cols[2].metric("Missing cells", f"{int(data.isna().sum().sum()):,}")
+            metric_cols[3].metric("Duplicate rows", f"{int(data.duplicated().sum()):,}")
+
+            with st.expander("Dataset preview", expanded=True):
+                st.dataframe(data.head(100), use_container_width=True)
+            with st.expander("Column information"):
+                info = pd.DataFrame({
+                    "Column": data.columns.astype(str),
+                    "Data type": [str(x) for x in data.dtypes],
+                    "Missing values": data.isna().sum().values,
+                    "Missing (%)": (data.isna().mean().values * 100).round(2),
+                    "Unique values": data.nunique(dropna=True).values,
+                })
+                st.dataframe(info, use_container_width=True)
+
+            st.subheader("Quick visual analysis")
+            numeric_columns = data.select_dtypes(include="number").columns.tolist()
+            if numeric_columns:
+                selected_numeric = st.selectbox("Choose a numeric column", numeric_columns, key="upload_numeric_column")
+                st.bar_chart(data[selected_numeric].dropna().value_counts().sort_index().head(30))
+            else:
+                st.caption("No numeric columns were found for a numeric chart.")
+
+            categorical_columns = data.select_dtypes(include=["object", "category", "bool"]).columns.tolist()
+            if categorical_columns:
+                selected_category = st.selectbox("Choose a category column", categorical_columns, key="upload_category_column")
+                category_counts = data[selected_category].astype("string").fillna("Missing").value_counts().head(15)
+                st.bar_chart(category_counts)
+
+            st.download_button(
+                "Download uploaded dataset",
+                data=data.to_csv(index=False).encode("utf-8"),
+                file_name=f"inspected_{Path(uploaded_file.name).stem}.csv",
+                mime="text/csv",
+            )
+        except Exception as exc:
+            st.error(f"Unable to read this file: {exc}")
+            st.caption("Check that the file is a valid CSV or Excel workbook and try again.")
+
+    st.divider()
+    st.subheader("Project datasets available on this installation")
+    dataset_paths = {
+        "Recommendation": BASE_DIR / "datasets/recommendation/Tourism_Recommendation_Location_Corrected.csv",
+        "Sentiment": BASE_DIR / "datasets/sentiment/TripAdvisor_Sentiment_Preprocessed.csv",
+        "Forecasting": BASE_DIR / "datasets/forecasting/Tourism_Monthly_Preprocessed.csv",
+        "Hotel booking": BASE_DIR / "datasets/hotel/Hotel_Booking_Preprocessed.csv",
+        "Travel chatbot": BASE_DIR / "datasets/chatbot/Travel_Chatbot_Preprocessed.csv",
+        "Chennai routing nodes": BASE_DIR / "datasets/routing/Chennai_Routing_Node_Index.csv",
+    }
+    rows = []
+    for label, path in dataset_paths.items():
+        if path.exists():
+            try:
+                frame = pd.read_csv(path, nrows=5, low_memory=False)
+                rows.append({"Dataset": label, "Status": "Available", "Columns": len(frame.columns), "File": path.name})
+            except Exception:
+                rows.append({"Dataset": label, "Status": "Found – could not preview", "Columns": "—", "File": path.name})
+        else:
+            rows.append({"Dataset": label, "Status": "Not found in deployment", "Columns": "—", "File": path.name})
+    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+
+
+def show_model_analytics_page():
+    st.title("📊 Model Analytics")
+    st.write("Evaluation reports and visualizations generated during model development.")
+    st.caption("Only saved evaluation results are displayed here. A prediction probability is not the same as model accuracy.")
+
+    report_paths = {
+        "Sentiment Analysis": BASE_DIR / "reports/sentiment/KNN_Evaluation_Results.csv",
+        "Tourism Forecasting": BASE_DIR / "reports/forecasting/KNN_Evaluation_Summary.csv",
+        "Hotel Cancellation": BASE_DIR / "reports/hotel/KNN_Evaluation_Results.csv",
+        "Travel Chatbot": BASE_DIR / "reports/chatbot/KNN_Evaluation_Results.csv",
+    }
+    available = [(name, path) for name, path in report_paths.items() if path.exists()]
+    if not available:
+        st.warning("No saved model evaluation reports were found in the reports folder.")
+    else:
+        for name, path in available:
+            with st.expander(name, expanded=True):
+                try:
+                    report = pd.read_csv(path)
+                    st.dataframe(report, use_container_width=True)
+                    numeric = report.select_dtypes(include="number").columns.tolist()
+                    if numeric and len(report) > 0:
+                        label_col = report.columns[0]
+                        if label_col not in numeric:
+                            chart_data = report.set_index(label_col)[numeric]
+                            if not chart_data.empty:
+                                st.bar_chart(chart_data)
+                        elif len(numeric) == 1:
+                            st.bar_chart(report[numeric[0]])
+                    st.download_button(
+                        f"Download {name} report",
+                        data=report.to_csv(index=False).encode("utf-8"),
+                        file_name=path.name, mime="text/csv",
+                        key=f"download_{name.replace(' ', '_')}",
+                    )
+                except Exception as exc:
+                    st.error(f"Could not read this report: {exc}")
+
+    st.divider()
+    st.subheader("Saved model visualizations")
+    image_paths = [
+        ("Sentiment confusion matrix", BASE_DIR / "visualizations/sentiment/KNN_Confusion_Matrix.png"),
+        ("Sentiment ROC curve", BASE_DIR / "visualizations/sentiment/KNN_ROC_Curve.png"),
+        ("Hotel confusion matrix", BASE_DIR / "visualizations/hotel/KNN_Hotel_Confusion_Matrix.png"),
+        ("Hotel ROC curve", BASE_DIR / "visualizations/hotel/KNN_Hotel_ROC_Curve.png"),
+    ]
+    existing_images = [(label, path) for label, path in image_paths if path.exists()]
+    if existing_images:
+        for label, path in existing_images:
+            st.markdown(f"**{label}**")
+            st.image(str(path), use_container_width=True)
+    else:
+        st.info("No saved confusion-matrix or ROC images were found in the visualizations folders.")
+
+    forecast_report = BASE_DIR / "reports/forecasting/KNN_Evaluation_Summary.csv"
+    if forecast_report.exists():
+        st.subheader("Forecasting evaluation")
+        try:
+            forecast_metrics = pd.read_csv(forecast_report)
+            st.dataframe(forecast_metrics, use_container_width=True)
+            st.caption("Forecasting errors such as MAE and RMSE are measured in the target tourism-value units; they are not classification accuracy percentages.")
+        except Exception as exc:
+            st.warning(f"Forecasting report could not be loaded: {exc}")
+
+
+
+# =========================================================
 # 13. LOGIN AND REGISTRATION
 # =========================================================
 
@@ -1576,6 +1730,12 @@ else:
                     "getting travel assistance and finding road routes in Chennai."
                 )
 
+        elif selected_page == "Dataset Management":
+            show_dataset_management_page()
+
+        elif selected_page == "Model Analytics":
+            show_model_analytics_page()
+
         elif selected_page == "My Profile":
             st.title("👤 My Profile")
             st.write("View and manage your account information.")
@@ -1692,27 +1852,22 @@ else:
 
         # Fixed navigation stays at the bottom of the browser viewport while scrolling.
         with st.container(key="fixed_bottom_nav"):
-            nav_dashboard, nav_profile = st.columns(2)
-            with nav_dashboard:
-                if st.button(
-                    "🏠 Dashboard",
-                    key="bottom_dashboard",
-                    use_container_width=True,
-                    type="primary" if selected_page == "Dashboard" else "secondary",
-                ):
-                    st.session_state.selected_page = "Dashboard"
-                    st.session_state.active_module = None
-                    st.rerun()
-            with nav_profile:
-                if st.button(
-                    "👤 My Profile",
-                    key="bottom_profile",
-                    use_container_width=True,
-                    type="primary" if selected_page == "My Profile" else "secondary",
-                ):
-                    st.session_state.selected_page = "My Profile"
-                    st.session_state.active_module = None
-                    st.rerun()
+            nav_dashboard, nav_datasets, nav_analytics, nav_profile = st.columns(4)
+            nav_items = [
+                (nav_dashboard, "🏠 Dashboard", "Dashboard", "bottom_dashboard"),
+                (nav_datasets, "🗂️ Datasets", "Dataset Management", "bottom_datasets"),
+                (nav_analytics, "📊 Model Analytics", "Model Analytics", "bottom_analytics"),
+                (nav_profile, "👤 My Profile", "My Profile", "bottom_profile"),
+            ]
+            for nav_column, label, page_name, button_key in nav_items:
+                with nav_column:
+                    if st.button(
+                        label, key=button_key, use_container_width=True,
+                        type="primary" if selected_page == page_name else "secondary",
+                    ):
+                        st.session_state.selected_page = page_name
+                        st.session_state.active_module = None
+                        st.rerun()
 
 
 
