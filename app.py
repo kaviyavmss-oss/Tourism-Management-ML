@@ -50,6 +50,7 @@ st.set_page_config(
 )
 
 BASE_DIR = Path(__file__).resolve().parent
+HERO_IMAGE_PATH = BASE_DIR / "assets" / "tourism_hero.png"
 
 RECOMMENDATION_DATA_PATHS = [
     BASE_DIR / "datasets" / "recommendation" / "Tourism_Recommendation_Location_Corrected.csv",
@@ -74,6 +75,8 @@ SESSION_DEFAULTS = {
     "authenticated": False,
     "user": None,
     "active_module": None,
+    "selected_page": "Dashboard",
+    "auth_choice": "Login",
     "sentiment_result": None,
     "recommendation_results": None,
     "recommendation_country": None,
@@ -124,6 +127,7 @@ def logout_user():
     st.session_state.authenticated = False
     st.session_state.user = None
     st.session_state.active_module = None
+    st.session_state.selected_page = "Dashboard"
     reset_module_results()
     st.rerun()
 
@@ -281,39 +285,51 @@ def load_country_attractions():
 MODULES = {
     "recommendation": {
         "icon": "🧭",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85",
         "title": "Discover Places to Visit",
         "description": "Choose a country and explore its popular tourist attractions.",
         "purpose": "Find tourist attractions in a country and explore their locations and visitor ratings.",
+        "algorithm": "Rating-Based Popularity Ranking (average rating and number of ratings)",
     },
     "sentiment": {
         "icon": "💬",
+        "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85",
         "title": "Understand Travel Reviews",
         "description": "Find out whether a travel review expresses a positive, neutral or negative opinion.",
         "purpose": "Enter a hotel or tourism review to understand the opinion expressed in it.",
+        "algorithm": "TF-IDF + K-Nearest Neighbors (KNN) Classifier",
     },
     "forecasting": {
         "icon": "📈",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85",
         "title": "Explore Tourism Trends",
         "description": "View historical tourism patterns and an estimate for the following month.",
         "purpose": "Explore historical tourism data and view the estimated tourism value for the next month.",
+        "algorithm": "K-Nearest Neighbors (KNN) Regression",
     },
     "hotel": {
         "icon": "🏨",
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85",
         "title": "Check Hotel Booking Risk",
         "description": "Enter booking details to estimate the possibility of cancellation.",
         "purpose": "Enter the details of a hotel booking to estimate whether it may be cancelled.",
+        "algorithm": "K-Nearest Neighbors (KNN) Classifier",
     },
     "chatbot": {
         "icon": "🤖",
+        "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85",
         "title": "Travel Assistant",
         "description": "Ask questions about flights, bookings, baggage and travel services.",
         "purpose": "Ask a travel-related question and receive a response from the travel assistant.",
+        "algorithm": "TF-IDF + K-Nearest Neighbors (KNN) Intent Classification",
     },
     "routing": {
         "icon": "🗺️",
+        "image": "https://images.unsplash.com/photo-1524666041070-9a8762d3fecb?auto=format&fit=crop&w=900&q=85",
         "title": "Find a Road Route",
         "description": "Explore a road route between selected locations in Chennai.",
         "purpose": "Choose two Chennai locations to calculate and view a road route between them.",
+        "algorithm": "Dijkstra's Shortest Path Algorithm",
     },
 }
 
@@ -600,6 +616,11 @@ def show_forecasting_module():
             f"{overview['starting_date']:%B %Y} to "
             f"{overview['ending_date']:%B %Y}"
         )
+        st.caption(
+            "The dataset identifies these records using codes such as T1 and T2. "
+            "They are displayed as Tourism Indicators because descriptive names "
+            "for the individual codes are not available in the supplied data."
+        )
 
         series_ids = available_series["series_id"].astype(int).tolist()
         series_names = dict(
@@ -609,12 +630,22 @@ def show_forecasting_module():
             )
         )
 
+        def format_tourism_series(series_id):
+            raw_name = str(series_names.get(series_id, "")).strip()
+            # The source contains short codes such as T1, T2, etc.
+            # No descriptive metadata is available to explain what each
+            # code represents, so show a clear label without guessing.
+            match = re.fullmatch(r"T\\s*(\\d+)", raw_name, flags=re.IGNORECASE)
+            if match:
+                return f"Tourism Indicator {int(match.group(1))} ({raw_name.upper()})"
+            if raw_name and raw_name.lower() not in {"nan", "none"}:
+                return raw_name
+            return f"Tourism Indicator {series_id}"
+
         selected_series_id = st.selectbox(
             "Choose a tourism indicator",
             options=series_ids,
-            format_func=lambda value: series_names.get(
-                value, "Tourism indicator"
-            ),
+            format_func=format_tourism_series,
         )
 
         details = get_series_forecast_details(selected_series_id)
@@ -690,11 +721,12 @@ def show_hotel_module():
         categorical_options = input_information["categorical_options"]
         categorical_defaults = input_information["categorical_defaults"]
         get_hotel_numeric_ranges()
-    except Exception:
+    except Exception as error:
         st.error(
             "Hotel booking information could not be loaded. "
             "Please check that the hotel data and saved model are available."
         )
+        st.code(f"{type(error).__name__}: {error}", language="text")
         return
 
     st.subheader("Booking Data Summary")
@@ -922,9 +954,13 @@ def show_hotel_module():
                 "booking": booking_input,
                 "result": prediction,
             }
-        except Exception:
+        except Exception as error:
             st.session_state.hotel_result = None
-            st.error("The booking could not be checked. Please review the entered details.")
+            st.error(
+                "The hotel cancellation prediction failed. "
+                "The technical error is shown below so it can be diagnosed."
+            )
+            st.code(f"{type(error).__name__}: {error}", language="text")
 
     saved = st.session_state.hotel_result
     if saved is not None:
@@ -1241,14 +1277,65 @@ def show_routing_module():
 
 
 # =========================================================
+# FIXED BOTTOM NAVIGATION STYLING
+# =========================================================
+
+st.markdown(
+    """
+    <style>
+    /* Keep the bottom navigation visible while the page scrolls. */
+    .st-key-fixed_bottom_nav {
+        position: fixed;
+        left: 50%;
+        bottom: 0.8rem;
+        transform: translateX(-50%);
+        width: min(760px, calc(100vw - 2rem));
+        z-index: 999999;
+        background: var(--secondary-background-color);
+        border: 1px solid rgba(128, 128, 128, 0.35);
+        border-radius: 18px;
+        padding: 0.65rem 1rem 0.2rem 1rem;
+        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+        backdrop-filter: blur(14px);
+    }
+    .st-key-fixed_bottom_nav [data-testid="stButton"] button {
+        min-height: 2.7rem;
+        border-radius: 12px;
+        font-weight: 600;
+    }
+    [data-testid="stAppViewBlockContainer"] {
+        padding-bottom: 6rem;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
+# =========================================================
 # 12. APPLICATION HEADER
 # =========================================================
 
-st.title("🌍 Tourism Explorer")
-st.caption(
-    "Discover places, understand travel reviews, explore tourism trends "
-    "and get helpful travel information."
-)
+header_left, header_right = st.columns([0.76, 0.24], vertical_alignment="center")
+with header_left:
+    st.title("🌍 Tourism Explorer")
+    st.caption(
+        "Discover places, understand travel reviews, explore tourism trends "
+        "and get helpful travel information."
+    )
+with header_right:
+    if st.session_state.authenticated and st.session_state.user:
+        st.markdown(
+            f"<div style='text-align:right; padding-top:10px; font-weight:600;'>"
+            f"👤 {st.session_state.user.get('full_name', 'User')}</div>",
+            unsafe_allow_html=True,
+        )
+        if st.button("Logout", key="header_logout", use_container_width=True):
+            logout_user()
+    else:
+        if st.button("Login", key="header_login", use_container_width=True):
+            st.session_state.auth_choice = "Login"
+            st.rerun()
 
 
 # =========================================================
@@ -1262,6 +1349,7 @@ if not st.session_state.authenticated:
         "Choose an option",
         ["Login", "Create Account"],
         horizontal=True,
+        key="auth_choice",
     )
 
     if selected_page == "Login":
@@ -1285,6 +1373,7 @@ if not st.session_state.authenticated:
                     st.session_state.authenticated = True
                     st.session_state.user = logged_in_user
                     st.session_state.active_module = None
+                    st.session_state.selected_page = "Dashboard"
                     reset_module_results()
                     st.rerun()
                 else:
@@ -1371,17 +1460,10 @@ else:
             "email": user["email"],
         }
 
-        st.sidebar.title("🌍 Tourism Explorer")
-        st.sidebar.write(f"Welcome, {user['full_name']}!")
-
-        selected_page = st.sidebar.radio(
-            "Main Menu",
-            ["Dashboard", "My Profile"],
-        )
-
-        st.sidebar.divider()
-        if st.sidebar.button("Logout", use_container_width=True):
-            logout_user()
+        # Dashboard and profile navigation is placed at the bottom of the page.
+        if "selected_page" not in st.session_state:
+            st.session_state.selected_page = "Dashboard"
+        selected_page = st.session_state.selected_page
 
         if selected_page == "Dashboard":
             active_module = st.session_state.active_module
@@ -1389,6 +1471,7 @@ else:
             if active_module is not None:
                 module = MODULES[active_module]
                 st.header(f"{module['icon']} {module['title']}")
+                st.caption(f"**Algorithm used:** {module['algorithm']}")
                 st.write(module["purpose"])
 
                 if active_module == "recommendation":
@@ -1409,7 +1492,42 @@ else:
                     st.rerun()
 
             else:
-                st.title(f"Welcome, {user['full_name']}! 👋")
+                # Compact hero section: welcoming text beside a richer travel image.
+                hero_text, hero_visual = st.columns(
+                    [1.05, 1.2],
+                    vertical_alignment="center",
+                )
+
+                with hero_text:
+                    st.markdown("**YOUR SMART TRAVEL COMPANION**")
+                    st.title(f"Welcome, {user['full_name']}! 👋")
+                    st.subheader("Explore more. Travel smarter.")
+                    st.write(
+                        "Discover destinations, understand traveller opinions "
+                        "and make smarter travel decisions with machine learning."
+                    )
+                    st.caption(
+                        "🌍 Discover places  ·  📊 Explore insights  ·  🧭 Plan journeys"
+                    )
+
+                with hero_visual:
+                    if HERO_IMAGE_PATH.exists():
+                        st.image(
+                            str(HERO_IMAGE_PATH),
+                            use_container_width=True,
+                        )
+                    else:
+                        st.warning(
+                            "Hero image not found. Please keep the assets folder "
+                            "next to app.py."
+                        )
+
+                stat_cols = st.columns(4)
+                stat_cols[0].metric("Tourism services", "6")
+                stat_cols[1].metric("Recommendation locations", "30")
+                stat_cols[2].metric("Forecasting series", "366")
+                stat_cols[3].metric("Route coverage", "Chennai")
+
                 st.subheader("Explore Your Tourism Services")
                 st.write(
                     "Choose a service below to discover tourist attractions, "
@@ -1420,16 +1538,24 @@ else:
                 st.divider()
                 module_items = list(MODULES.items())
 
-                for row_number in range(0, len(module_items), 2):
-                    columns = st.columns(2)
+                # Three-column cards with a separate image for each ML module.
+                for row_number in range(0, len(module_items), 3):
+                    columns = st.columns(3, gap="large")
                     for column, (module_id, module) in zip(
                         columns,
-                        module_items[row_number : row_number + 2],
+                        module_items[row_number : row_number + 3],
                     ):
                         with column:
                             with st.container(border=True):
+                                st.image(
+                                    module["image"],
+                                    width=420,
+                                )
                                 st.markdown(
-                                    f"## {module['icon']} {module['title']}"
+                                    f"### {module['icon']} {module['title']}"
+                                )
+                                st.caption(
+                                    f"**Algorithm used:** {module['algorithm']}"
                                 )
                                 st.write(module["description"])
                                 if st.button(
@@ -1563,6 +1689,31 @@ else:
                         st.success(message)
                     else:
                         st.error(message)
+
+        # Fixed navigation stays at the bottom of the browser viewport while scrolling.
+        with st.container(key="fixed_bottom_nav"):
+            nav_dashboard, nav_profile = st.columns(2)
+            with nav_dashboard:
+                if st.button(
+                    "🏠 Dashboard",
+                    key="bottom_dashboard",
+                    use_container_width=True,
+                    type="primary" if selected_page == "Dashboard" else "secondary",
+                ):
+                    st.session_state.selected_page = "Dashboard"
+                    st.session_state.active_module = None
+                    st.rerun()
+            with nav_profile:
+                if st.button(
+                    "👤 My Profile",
+                    key="bottom_profile",
+                    use_container_width=True,
+                    type="primary" if selected_page == "My Profile" else "secondary",
+                ):
+                    st.session_state.selected_page = "My Profile"
+                    st.session_state.active_module = None
+                    st.rerun()
+
 
 
 # =========================================================
